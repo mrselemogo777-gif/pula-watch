@@ -321,3 +321,10 @@ def get_all_reports():
         return {"status": "success", "count": len(all_reports), "reports": all_reports}
     except Exception as e:
         return {"status": "error", "message": str(e)}
+
+from services.solar_borehole import BoreholeRequest, calculate_borehole_solar
+
+@app.post("/solar-borehole")
+def size_solar_borehole(req: BoreholeRequest):
+    """Sizes a solar borehole pumping system using hydraulic physics."""
+    return calculate_borehole_solar(req)
