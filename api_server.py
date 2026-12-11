@@ -328,3 +328,30 @@ from services.solar_borehole import BoreholeRequest, calculate_borehole_solar
 def size_solar_borehole(req: BoreholeRequest):
     """Sizes a solar borehole pumping system using hydraulic physics."""
     return calculate_borehole_solar(req)
+
+@app.get("/solar-coords")
+def get_solar_by_coords(lat: float, lon: float):
+    """Fetches real NASA POWER solar data for an EXACT GPS coordinate."""
+    import requests
+    url = f"https://power.larc.nasa.gov/api/temporal/daily/point?parameters=ALLSKY_SFC_SW_DWN&community=RE&longitude={lon}&latitude={lat}&start=20230101&end=20231231&format=JSON"
+    
+    try:
+        response = requests.get(url, timeout=15)
+        data = response.json()
+        solar_data = data.get("properties", {}).get("parameter", {}).get("ALLSKY_SFC_SW_DWN", {})
+        values = [v for k, v in solar_data.items() if v != -999.0]
+        
+        if not values:
+            return {"status": "error", "message": "No solar data returned"}
+            
+        avg_daily_irradiance = sum(values) / len(values)
+        
+        return {
+            "status": "success",
+            "lat": lat,
+            "lon": lon,
+            "avg_daily_irradiance_kwh_m2": round(avg_daily_irradiance, 2),
+            "source": "NASA POWER API (Exact GPS coordinates)"
+        }
+    except Exception as e:
+        return {"status": "error", "message": str(e)}
