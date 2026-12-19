@@ -175,15 +175,19 @@ COORDS = {
 def get_merged_forecast():
     """Fetches live 10-day forecasts for ALL districts, comparing to real quarterly baselines."""
     import datetime
-    current_month = datetime.datetime.now().month
-    current_quarter = (current_month - 1) // 3
+    today = datetime.datetime.now()
+    # Determine which dekad-of-month we are in: 1-10 = dekad 1, 11-20 = dekad 2, 21-31 = dekad 3
+    day = today.day
+    dekad_of_month = 1 if day <= 10 else (2 if day <= 20 else 3)
+    current_month = today.month
     
     results = []
     for district, (lat, lon) in COORDS.items():
-        # 1. Get REAL quarterly baseline from CSV
+        # 1. Get REAL same-dekad baseline from CSV (same month, same dekad-of-month)
         historical = df[
             (df['district'] == district) & 
-            (df['month'].between(current_quarter*3 + 1, current_quarter*3 + 3))
+            (df['month'] == current_month) &
+            (df['date'].dt.day.apply(lambda d: 1 if d <= 10 else (2 if d <= 20 else 3)) == dekad_of_month)
         ]
         
         if historical.empty:
