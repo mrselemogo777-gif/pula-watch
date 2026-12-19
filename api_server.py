@@ -139,6 +139,9 @@ class FieldReport(BaseModel):
     grass: str
     notes: str
     timestamp: str
+    zero_tillage: bool = False
+    mulching: bool = False
+    kraal_manure: bool = False
 
 @app.post("/report")
 def submit_field_report(report: FieldReport):
