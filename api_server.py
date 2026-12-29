@@ -238,6 +238,15 @@ def get_merged_forecast():
             })
         except Exception as e:
             print(f"Forecast failed for {district}: {e}")
+            results.append({
+                "district": district,
+                "forecast_mm": None,
+                "max_temp_c": None,
+                "max_thi": None,
+                "baseline_mm": round(float(real_baseline), 1) if real_baseline else None,
+                "anomaly_pct": None,
+                "status": "ERROR"
+            })
             
     return {"status": "success", "data": results}
 
