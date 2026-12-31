@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-30T15:52:27.763983Z",
+  "generated_at": "2026-12-31T16:04:09.109192Z",
   "dekad": "2026-12-01",
   "predictions": [
     {
       "district": "CENTRAL",
       "dekad": "2026-12-01",
-      "probability": 0.0167,
+      "probability": 0.015,
       "tier": "LOW",
       "rfh": 7.9,
-      "r1q": 74.0,
-      "ndvi_vim": 0.4811,
-      "ndvi_viq": 125.076,
+      "r1q": 74.8,
+      "ndvi_vim": 0.5163,
+      "ndvi_viq": 118.0077,
       "food_security_flag": "NORMAL"
     },
     {
       "district": "CHOBE",
       "dekad": "2026-12-01",
-      "probability": 0.0033,
+      "probability": 0.0083,
       "tier": "LOW",
       "rfh": 25.2,
-      "r1q": 86.6,
-      "ndvi_vim": 0.5507,
-      "ndvi_viq": 116.7458,
+      "r1q": 82.9,
+      "ndvi_vim": 0.7165,
+      "ndvi_viq": 127.5287,
       "food_security_flag": "NORMAL"
     },
     {
       "district": "GHANZI",
       "dekad": "2026-12-01",
-      "probability": 0.0017,
+      "probability": 0.0,
       "tier": "LOW",
       "rfh": 11.7,
-      "r1q": 77.4,
-      "ndvi_vim": 0.4495,
-      "ndvi_viq": 145.2099,
+      "r1q": 117.6,
+      "ndvi_vim": 0.4477,
+      "ndvi_viq": 127.5538,
       "food_security_flag": "NORMAL"
     },
     {
@@ -41,9 +41,9 @@
       "probability": 0.0,
       "tier": "LOW",
       "rfh": 8.8,
-      "r1q": 105.9,
-      "ndvi_vim": 0.3061,
-      "ndvi_viq": 134.4178,
+      "r1q": 143.4,
+      "ndvi_vim": 0.3163,
+      "ndvi_viq": 128.0375,
       "food_security_flag": "NORMAL"
     },
     {
@@ -52,9 +52,9 @@
       "probability": 0.0,
       "tier": "LOW",
       "rfh": 13.5,
-      "r1q": 77.1,
-      "ndvi_vim": 0.5364,
-      "ndvi_viq": 135.2194,
+      "r1q": 91.3,
+      "ndvi_vim": 0.531,
+      "ndvi_viq": 118.4322,
       "food_security_flag": "NORMAL"
     },
     {
@@ -63,31 +63,31 @@
       "probability": 0.0,
       "tier": "LOW",
       "rfh": 8.3,
-      "r1q": 79.7,
-      "ndvi_vim": 0.4866,
-      "ndvi_viq": 146.8992,
+      "r1q": 106.8,
+      "ndvi_vim": 0.4756,
+      "ndvi_viq": 128.6087,
       "food_security_flag": "NORMAL"
     },
     {
       "district": "NORTH EAST",
       "dekad": "2026-12-01",
-      "probability": 0.0252,
+      "probability": 0.027,
       "tier": "LOW",
       "rfh": 4.8,
-      "r1q": 71.5,
-      "ndvi_vim": 0.5732,
-      "ndvi_viq": 133.9145,
+      "r1q": 65.5,
+      "ndvi_vim": 0.628,
+      "ndvi_viq": 128.4504,
       "food_security_flag": "NORMAL"
     },
     {
       "district": "NORTH WEST",
       "dekad": "2026-12-01",
-      "probability": 0.01,
+      "probability": 0.0,
       "tier": "LOW",
       "rfh": 16.4,
-      "r1q": 76.8,
-      "ndvi_vim": 0.5204,
-      "ndvi_viq": 125.6436,
+      "r1q": 104.5,
+      "ndvi_vim": 0.6139,
+      "ndvi_viq": 127.2964,
       "food_security_flag": "NORMAL"
     },
     {
@@ -96,9 +96,9 @@
       "probability": 0.0,
       "tier": "LOW",
       "rfh": 9.1,
-      "r1q": 72.3,
-      "ndvi_vim": 0.5501,
-      "ndvi_viq": 140.1702,
+      "r1q": 86.5,
+      "ndvi_vim": 0.524,
+      "ndvi_viq": 120.2533,
       "food_security_flag": "NORMAL"
     },
     {
@@ -107,11 +107,11 @@
       "probability": 0.0,
       "tier": "LOW",
       "rfh": 8.1,
-      "r1q": 90.1,
-      "ndvi_vim": 0.4494,
-      "ndvi_viq": 142.7389,
+      "r1q": 116.2,
+      "ndvi_vim": 0.4528,
+      "ndvi_viq": 128.8913,
       "food_security_flag": "NORMAL"
     }
   ],
-  "ndvi_date": "2026-12-01"
+  "ndvi_date": "2026-12-21"
 }
